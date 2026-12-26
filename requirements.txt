@@ -1,0 +1,8 @@
+ollama
+pydantic
+duckdb
+pytest
+sqlglot
+mcp
+streamlit
+pandas

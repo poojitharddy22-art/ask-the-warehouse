@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.duckdb
+*.zip
+traces.jsonl
+# personal files that must never be published
+*.docx
+*.pdf
